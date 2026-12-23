@@ -78,13 +78,6 @@ A public sample from my earlier Android development work, reflecting an interest
 </tr>
 </table>
 
-### 🧠 Currently exploring
-
-- **Change Data Capture (CDC)** and transaction-aware data validation.
-- **Financial invariant checking** and reconciliation in event-driven systems.
-- **Distributed systems design**: outbox/inbox patterns, ordering, concurrency, and failure handling.
-- **AI-assisted software products** built with modern Java and Spring Boot.
-
 ### 🤝 Let's connect
 
 I'm interested in exchanging ideas about **backend architecture, fintech engineering, distributed systems, and Java**.
