@@ -78,6 +78,16 @@ A public sample from my earlier Android development work, reflecting an interest
 </tr>
 </table>
 
+### 📊 GitHub Language Statistics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=default&amp;hide_border=true" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=default&amp;hide_border=true" alt="Most used languages across GitHub repositories" />
+  </picture>
+</p>
+
 ### 🤝 Let's connect
 
 I'm interested in exchanging ideas about **backend architecture, fintech engineering, distributed systems, and Java**.
