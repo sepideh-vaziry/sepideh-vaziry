@@ -1,21 +1,92 @@
-## Hi there, I'm Sepideh 👋
+<h1 align="center">Hi, I'm Sepideh Vaziry 👋</h1>
+<h3 align="center">Senior Java Backend Engineer | Spring Boot • Distributed Systems • Fintech</h3>
 
-Java Backend Developer specializing in secure, scalable, and performant backend systems. Expert in designing and implementing microservices architectures, automating deployments, and optimizing database performance. Proficient in Spring Boot, MySQL, PostgreSQL, Redis, RabbitMQ, GitLab CI, Docker, Kubernetes, Helm, and ArgoCD.
-
-## 🛠️ Technologies & Tools
-
-- **Languages:** Java, Kotlin
-- **Frameworks:** Spring Boot, Android
-- **Databases:** MySQL, PostgreSQL, Redis
-- **Message Queuing:** RabbitMQ, Apache Kafka
-- **CI/CD:** GitLab CI/CD
-- **Containerization:** Docker, Kubernetes
-- **Infrastructure:** Helm, ArgoCD
-
-  <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&layout=compact&langs_count=8&theme=gotham"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sepideh-vaziry/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://sepideh-vaziry.github.io/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:sepideh.vaziry@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://medium.com/@sepideh.vaziry"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
 </p>
 
-## 🔗 Connect with Me
+I'm a **Java backend engineer with 11+ years of software development experience**, focused on designing and evolving reliable, secure, and scalable systems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://sepideh-vaziry.github.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sepideh-vaziry/) [![Gmail](https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red)](mailto:sepideh.vaziry@gmail.com) [![Medium](https://img.shields.io/badge/-Medium-%23000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@sepideh.vaziry)
+My work centers on **financial platforms, payment and credit workflows, microservices, and distributed data consistency**. I enjoy solving the engineering problems behind systems that must handle transactions correctly—especially concurrency, idempotency, failure recovery, and observability.
+
+### 🔍 What I focus on
+
+- **Backend architecture:** Java, Spring Boot, REST APIs, microservices, and service-to-service communication.
+- **Transactional correctness:** payment workflows, database transactions, consistency, idempotency, and safe retries.
+- **Data & messaging:** PostgreSQL, MySQL/MariaDB, Redis, RabbitMQ, and event-driven integration.
+- **Production engineering:** performance tuning, monitoring, tracing, incident investigation, and resilient services.
+- **Delivery & operations:** Docker, Kubernetes/OpenShift, Helm, Argo CD, and GitLab CI/CD.
+- **Applied AI:** building practical applications that bring AI-powered analysis into backend products.
+
+### 🧰 Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Java, Kotlin |
+| **Backend** | Spring Boot, Spring Security, Spring Data JPA, REST, gRPC |
+| **Data** | PostgreSQL, MySQL, MariaDB, Redis, Liquibase |
+| **Messaging & integration** | RabbitMQ, Apache Kafka, Debezium, OpenTelemetry |
+| **Reliability & observability** | Resilience4j, Prometheus, ELK, Grafana Tempo |
+| **DevOps** | Docker, Kubernetes, OpenShift, Helm, Argo CD, GitLab CI/CD |
+| **AI tooling** | OpenAI APIs, Ollama |
+
+### 🚀 Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Reservation System](https://github.com/sepideh-vaziry/reservation)**
+
+A Java / Spring Boot REST API with JWT-based authentication, relational persistence, Liquibase migrations, and load-testing examples.
+
+**Focus:** API design · Security · Database integration
+
+</td>
+<td width="50%" valign="top">
+
+**[gRPC with Spring Boot](https://github.com/sepideh-vaziry/grpc)**
+
+A two-service example demonstrating synchronous inter-service communication with gRPC and Protocol Buffers.
+
+**Focus:** Microservices · gRPC · Service communication
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[AI Customer Feedback Analyzer — Dashboard](https://github.com/sepideh-vaziry/customer-feedback-analyzer-dashboard)**
+
+A frontend repository for an AI-assisted customer feedback analysis product. The associated backend is maintained separately.
+
+**Focus:** AI products · Product engineering
+
+</td>
+<td width="50%" valign="top">
+
+**[Android Clean Architecture](https://github.com/sepideh-vaziry/android-clean-architecture)**
+
+A public sample from my earlier Android development work, reflecting an interest in modular, maintainable software design.
+
+**Focus:** Clean architecture · Kotlin · Android
+
+</td>
+</tr>
+</table>
+
+### 🧠 Currently exploring
+
+- **Change Data Capture (CDC)** and transaction-aware data validation.
+- **Financial invariant checking** and reconciliation in event-driven systems.
+- **Distributed systems design**: outbox/inbox patterns, ordering, concurrency, and failure handling.
+- **AI-assisted software products** built with modern Java and Spring Boot.
+
+### 🤝 Let's connect
+
+I'm interested in exchanging ideas about **backend architecture, fintech engineering, distributed systems, and Java**.
+
+[LinkedIn](https://www.linkedin.com/in/sepideh-vaziry/) · [Portfolio](https://sepideh-vaziry.github.io/) · [Medium](https://medium.com/@sepideh.vaziry) · [Email](mailto:sepideh.vaziry@gmail.com)
