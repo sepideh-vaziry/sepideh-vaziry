@@ -78,12 +78,15 @@ A public sample from my earlier Android development work, reflecting an interest
 </tr>
 </table>
 
-### 🧠 Currently exploring
+### 📊 GitHub Language Statistics
 
-- **Change Data Capture (CDC)** and transaction-aware data validation.
-- **Financial invariant checking** and reconciliation in event-driven systems.
-- **Distributed systems design**: outbox/inbox patterns, ordering, concurrency, and failure handling.
-- **AI-assisted software products** built with modern Java and Spring Boot.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=default&amp;hide_border=true" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=default&amp;hide_border=true" alt="Most used languages across GitHub repositories" />
+  </picture>
+</p>
 
 ### 🤝 Let's connect
 
