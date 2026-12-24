@@ -82,9 +82,9 @@ A public sample from my earlier Android development work, reflecting an interest
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=github_dark&amp;hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=default&amp;hide_border=true" />
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sepideh-vaziry&amp;layout=compact&amp;langs_count=8&amp;theme=default&amp;hide_border=true" alt="Most used languages across GitHub repositories" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
+    <img src="./assets/languages-light.svg" alt="Most used languages across public and private GitHub repositories, by code bytes" />
   </picture>
 </p>
 
